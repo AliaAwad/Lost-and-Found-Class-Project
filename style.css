@@ -1,0 +1,480 @@
+/* =========================================
+   FINDIT - LOST & FOUND
+   Main Stylesheet
+========================================= */
+ 
+ 
+/* 1. GLOBAL SETTINGS */
+ 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+html {
+    scroll-behavior: smooth;
+}
+ 
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f7fb;
+    color: #172b45;
+    line-height: 1.6;
+}
+ 
+a {
+    text-decoration: none;
+    color: inherit;
+}
+ 
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+ 
+ 
+/* 2. NAVIGATION */
+ 
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 8%;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e8edf3;
+}
+ 
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 23px;
+    font-weight: 700;
+    color: #172b45;
+}
+ 
+.logo-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    background-color: #2563eb;
+    color: white;
+    font-weight: bold;
+}
+ 
+.navbar nav {
+    display: flex;
+    gap: 35px;
+}
+ 
+.navbar nav a {
+    color: #52647a;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+ 
+.navbar nav a:hover {
+    color: #2563eb;
+}
+ 
+.nav-button {
+    background-color: #2563eb;
+    color: white;
+    padding: 11px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+ 
+.nav-button:hover {
+    background-color: #1d4ed8;
+}
+ 
+ 
+/* 3. HERO SECTION */
+ 
+.hero {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    padding: 80px 12%;
+    background: linear-gradient(
+        120deg,
+        #172b45,
+        #254b75
+    );
+    color: white;
+}
+ 
+.hero-content {
+    max-width: 680px;
+}
+ 
+.eyebrow {
+    display: inline-block;
+    color: #60a5fa;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+ 
+.hero h1 {
+    font-size: clamp(36px, 5vw, 54px);
+    line-height: 1.15;
+    margin-bottom: 22px;
+    letter-spacing: -1.5px;
+}
+ 
+.hero p {
+    max-width: 590px;
+    color: #d3deeb;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+ 
+.primary-button {
+    display: inline-block;
+    background-color: #3b82f6;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+ 
+.primary-button:hover {
+    background-color: #2563eb;
+    transform: translateY(-2px);
+}
+ 
+ 
+/* 4. REPORT SECTION */
+ 
+.report-section {
+    max-width: 850px;
+    margin: 80px auto;
+    padding: 50px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 8px 35px rgba(23, 43, 69, 0.06);
+}
+ 
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+ 
+.section-heading h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #172b45;
+}
+ 
+.section-heading p {
+    color: #718096;
+    font-size: 15px;
+}
+ 
+ 
+/* 5. FORM ELEMENTS */
+ 
+.form-group {
+    margin-bottom: 25px;
+}
+ 
+.form-group > label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #263b53;
+    margin-bottom: 9px;
+}
+ 
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #dce3ec;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #172b45;
+    outline: none;
+    transition: border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+ 
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.12);
+}
+ 
+.form-group textarea {
+    resize: vertical;
+}
+ 
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #a0aec0;
+}
+ 
+ 
+/* 6. IMAGE UPLOAD AREA */
+ 
+.upload-area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 35px 20px;
+    border: 2px dashed #cbd5e1;
+    border-radius: 12px;
+    background-color: #f8faff;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+ 
+.upload-area:hover {
+    border-color: #3b82f6;
+    background-color: #eff6ff;
+}
+ 
+.upload-icon {
+    font-size: 36px;
+    color: #3b82f6;
+    margin-bottom: 10px;
+}
+ 
+.upload-area p {
+    color: #52647a;
+    font-size: 14px;
+}
+ 
+.upload-description {
+    margin-top: 5px;
+    font-size: 13px !important;
+    color: #94a3b8 !important;
+}
+ 
+.upload-area input[type="file"] {
+    display: none;
+}
+ 
+.upload-button {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 10px 20px;
+    border-radius: 7px;
+    background-color: #2563eb;
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+ 
+.upload-button:hover {
+    background-color: #1d4ed8;
+}
+ 
+.file-info {
+    margin-top: 12px;
+    font-size: 12px !important;
+    color: #94a3b8 !important;
+}
+ 
+#image-preview {
+    max-width: 100%;
+    max-height: 250px;
+    margin-top: 20px;
+    border-radius: 10px;
+    object-fit: contain;
+}
+ 
+ 
+/* 7. SUBMIT BUTTON */
+ 
+.submit-button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2563eb;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+ 
+.submit-button:hover {
+    background-color: #1d4ed8;
+}
+ 
+#form-status {
+    margin-top: 15px;
+    font-size: 14px;
+    text-align: center;
+}
+ 
+ 
+/* 8. ABOUT SECTION */
+ 
+.about-section {
+    padding: 80px 10%;
+    background-color: #edf2f8;
+    text-align: center;
+}
+ 
+.about-section h2 {
+    font-size: 32px;
+    margin-bottom: 45px;
+    color: #172b45;
+}
+ 
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+ 
+.feature-card {
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0 5px 20px rgba(23, 43, 69, 0.04);
+    transition: transform 0.3s ease;
+}
+ 
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+ 
+.feature-number {
+    display: inline-block;
+    color: #3b82f6;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+ 
+.feature-card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+ 
+.feature-card p {
+    color: #718096;
+    font-size: 14px;
+}
+ 
+ 
+/* 9. FOOTER */
+ 
+footer {
+    padding: 40px 20px;
+    background-color: #172b45;
+    color: white;
+    text-align: center;
+}
+ 
+.footer-logo {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+ 
+footer p {
+    color: #cbd5e1;
+    font-size: 13px;
+}
+ 
+.copyright {
+    margin-top: 20px;
+    color: #94a3b8 !important;
+}
+ 
+ 
+/* 10. RESPONSIVE DESIGN */
+ 
+@media (max-width: 768px) {
+ 
+    .navbar {
+        padding: 18px 5%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+ 
+    .navbar nav {
+        gap: 15px;
+        order: 3;
+        width: 100%;
+        justify-content: center;
+    }
+ 
+    .navbar nav a {
+        font-size: 13px;
+    }
+ 
+    .nav-button {
+        padding: 9px 13px;
+        font-size: 12px;
+    }
+ 
+    .hero {
+        min-height: 400px;
+        padding: 65px 7%;
+    }
+ 
+    .hero h1 {
+        font-size: 38px;
+    }
+ 
+    .report-section {
+        margin: 40px 15px;
+        padding: 30px 20px;
+    }
+ 
+    .features {
+        grid-template-columns: 1fr;
+    }
+ 
+    .about-section {
+        padding: 60px 7%;
+    }
+ 
+}
+ 
+@media (max-width: 420px) {
+ 
+    .navbar nav {
+        gap: 10px;
+    }
+ 
+    .navbar nav a {
+        font-size: 12px;
+    }
+ 
+    .hero h1 {
+        font-size: 32px;
+    }
+ 
+    .section-heading h2,
+    .about-section h2 {
+        font-size: 26px;
+    }
+ 
+}
