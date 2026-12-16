@@ -38,8 +38,7 @@ We came across some configuration issues during the project, particularly with t
 
 Project Links
 
-Live website: https://d2ampwi6h2f78a.cloudfront.net/
-
+Live website: https://dj91a3gk7mwtg.cloudfront.net
 GitHub: https://github.com/AliaAwad/Lost-and-Found-Class-Project
 
 What I Learned
